@@ -1,3 +1,5 @@
+
+***
 # Descrição do sistema 
 Planner pessoal com o objetivo de automatizar o seu dia de forma a deixá-lo mais produtivo.
 
@@ -24,3 +26,4 @@ Primeiro o usuário administrador, cadastra usuários, equipes, funcionários, o
 # Diagrama de Casos de Uso
 
 ![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/a7e455518e024c18dcf55e775ffab32936cdf370/prototipo/usecase.png)
+***
