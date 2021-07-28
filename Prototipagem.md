@@ -19,3 +19,6 @@ Primeiro o usuário administrador, cadastra usuários, equipes, funcionários, o
 * Manutenção de Chamado
 * Manutenção de Calendário
 * Visualizar Notificação
+
+# Diagrama de Casos de Uso
+
