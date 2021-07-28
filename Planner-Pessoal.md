@@ -1,0 +1,13 @@
+# Business Case Simplificado
+Em uma empresa, ou até mesmo em uso pessoal, se faz necessário ter um organizador que pudesse auxiliar em mostrar as tarefas diárias de forma a torná-las mais produtivas. Em certa ocasião uma pessoa precisa administrar os conteúdos e serviços de trabalho, verificar uma agenda diária de compromissos, calendário de forma prática, eficiente de modo que possa economizar tempo e tornar o dia ainda mais produtivo sem que possa perder nada que foi planejado. A principal ideia do software é um organizador de ideias, ajustando conforme a necessidade do usuário, seja ela, financeira, pessoal, corporativa, acadêmica ou até mesmo em compras pessoais. 
+
+# Processo de Negócio Principal
+Primeiro o usuário administrador, cadastra usuários, equipes, funcionários, ou quaisquer pessoas que estejam integradas naquele projeto. O calendário é possível indicar os afazeres próximos ou até no mesmo dia, com data e hora específica, basta apenas em clicar no dia e selecionar nome do evento, data, hora e pessoas envolvidas, podendo até mesmo utilizar de recursos de itens necessários para aquele "chamado", observações gerais, e o sistema se encarregará de alertá-lo. Em outra aba de custos pessoais/ metas é possível cadastrar o valor do salário e gastos e o sistema se encarregará de mostrar os gastos e organizar os gráficos e gerando relatórios. Por fim, mostrar economia e fechar chamado assim que resolvido. 
+
+# Entidades
+Usuários, Chamado, Notificação e Montante Inicial
+
+# Casos de Uso
+
+* Manutenção de Chamado
+* Manutenção de Usuário
