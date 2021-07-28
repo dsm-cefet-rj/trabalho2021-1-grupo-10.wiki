@@ -1,4 +1,5 @@
-## Automatizando o seu dia de forma a deixá-lo mais produtivo
+# Descrição do sistema 
+Planner pessoal com o objetivo de automatizar o seu dia de forma a deixá-lo mais produtivo.
 
 # Business Case Simplificado
 Em uma empresa, ou até mesmo em uso pessoal, se faz necessário ter um organizador que pudesse auxiliar em mostrar as tarefas diárias de forma a torná-las mais produtivas. Em certa ocasião uma pessoa precisa administrar os conteúdos e serviços de trabalho, verificar uma agenda diária de compromissos, calendário de forma prática, eficiente de modo que possa economizar tempo e tornar o dia ainda mais produtivo sem que possa perder nada que foi planejado. A principal ideia do software é um organizador de ideias, ajustando conforme a necessidade do usuário, seja ela, financeira, pessoal, corporativa, acadêmica ou até mesmo em compras pessoais. 
