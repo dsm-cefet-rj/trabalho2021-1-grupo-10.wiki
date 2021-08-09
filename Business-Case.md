@@ -8,7 +8,7 @@ Para tal, foi considerado que o programa será feito para pessoas de uso mobile.
 A Tabela está abaixo.
 
 
-![Tabela.](https://prnt.sc/1le8zxh)
+![Tabela.](https://ibb.co/m4n3tNs)
 
 # Periodo de Retorno
 Com base na tabela acima, o período de retorno será de 12 meses para que dê lucro.
