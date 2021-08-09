@@ -8,7 +8,7 @@ Para tal, foi considerado que o programa será feito para pessoas de uso mobile.
 A Tabela está abaixo.
 
 
-![Tabela.](https://i.ibb.co/M7zmpBT/VLP2.jpg = 250x250)
+![Tabela.](https://i.ibb.co/M7zmpBT/VLP2.jpg)
 
 
 
