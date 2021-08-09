@@ -21,10 +21,11 @@ Com base na tabela acima, o período de retorno será de 12 meses para que dê l
 2. Menor risco de vazar dados pessoais e empresariais.
 3. Qualidade na hora de realizar um chamado.
 4. Baixo custo da mensalidade.
-5. Facilidade de uso
+5. Facilidade de uso.
 
 # Riscos
 1. Demanda incerta.
 2. Dependência de clientes fixos.
 3. Design considerado dificil de realizar.
 4. Programas similares já existentes no mercado
+5. Dependência de um servidor.
