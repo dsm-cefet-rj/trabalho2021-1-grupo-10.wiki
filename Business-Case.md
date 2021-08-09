@@ -9,4 +9,9 @@ A Tabela está abaixo.
 
 ![](https://prnt.sc/1ldtso6)
 
+# Periodo de Retorno
+Com base na tabela acima, o período de retorno será de 12 meses.
+
+# Riscos e Beneficios
+
 
