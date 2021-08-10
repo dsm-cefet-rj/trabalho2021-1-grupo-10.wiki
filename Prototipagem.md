@@ -24,3 +24,19 @@ Primeiro o usuário administrador, cadastra usuários, equipes, funcionários, o
 # Diagrama de Casos de Uso
 
 ![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/a7e455518e024c18dcf55e775ffab32936cdf370/prototipo/usecase.png)
+
+# Telas do Protótipo
+
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/7cee5a621cac61170acfaaea4e9aabe97ad22bba/prototipo/Login%20(1).jpg)
+
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/7cee5a621cac61170acfaaea4e9aabe97ad22bba/prototipo/Main.jpg)
+
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/7cee5a621cac61170acfaaea4e9aabe97ad22bba/prototipo/Chamado_detalhes.jpg)
+
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/7cee5a621cac61170acfaaea4e9aabe97ad22bba/prototipo/Chamado_detalhes_ades%C3%B5es.jpg)
+
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/7cee5a621cac61170acfaaea4e9aabe97ad22bba/prototipo/Chamado_detalhes_perfil.jpg)
+
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/7cee5a621cac61170acfaaea4e9aabe97ad22bba/prototipo/Chamado_detalhes_salvo.jpg)
+
+https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/7cee5a621cac61170acfaaea4e9aabe97ad22bba/prototipo/Chamado_detalhes_salvo%20(1).jpg
