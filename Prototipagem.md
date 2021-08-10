@@ -39,4 +39,4 @@ Primeiro o usuário administrador, cadastra usuários, equipes, funcionários, o
 
 ![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/7cee5a621cac61170acfaaea4e9aabe97ad22bba/prototipo/Chamado_detalhes_salvo.jpg)
 
-https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/7cee5a621cac61170acfaaea4e9aabe97ad22bba/prototipo/Chamado_detalhes_salvo%20(1).jpg
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/7cee5a621cac61170acfaaea4e9aabe97ad22bba/prototipo/Chamado_detalhes_salvo%20(1).jpg)
