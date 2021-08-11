@@ -1,11 +1,13 @@
-# Descrição do sistema 
-Planner pessoal com o objetivo de automatizar o seu dia de forma a deixá-lo mais produtivo.
+# Descrição do sistema e nome do sistema
+    _Taskener_ é um aplicativo com o objetivo de melhorar a coordenação de funcionários de uma empresa, permitindo que estes criem chamados para resolver problemas.
 
 # Business Case Simplificado
-Em uma empresa, ou até mesmo em uso pessoal, se faz necessário ter um organizador que pudesse auxiliar em mostrar as tarefas diárias de forma a torná-las mais produtivas. Em certa ocasião uma pessoa precisa administrar os conteúdos e serviços de trabalho, verificar uma agenda diária de compromissos, calendário de forma prática, eficiente de modo que possa economizar tempo e tornar o dia ainda mais produtivo sem que possa perder nada que foi planejado. A principal ideia do software é um organizador de ideias, ajustando conforme a necessidade do usuário, seja ela, financeira, pessoal, corporativa, acadêmica ou até mesmo em compras pessoais.
+    Dentro do ambiente empresarial, é necessário que os funcionários tenham uma boa coordenação entre si para que os objetivos e metas da empresa sejam cumpridos, alcançando resultados sempre melhores. Assim sendo, torna-se necessária a implementação de uma ferramenta que permita aos funcionários se coordenarem e cooperarem da melhor forma possível, pois em boa parte dos casos muito tempo é gasto com falhas de comunicação e falta de otimização. Seguindo esta ideia, o _Taskener_ oferece uma forma simples, porém poderosa, para que as equipes se coordenem rapidamente e possam investir a maior parte do seu tempo no que realmente será produtivo. Para isto, o _Taskener_ torna a criação e visualização de chamados a mais prática possível, automatizando notificações, além de também funcionar como uma lista de afazeres diária, tudo para otimizar o tempo dos usuários e torná-los mais produtivos.
 
 # Processo de Negócio Principal
-Primeiro o usuário administrador, cadastra usuários, equipes, funcionários, ou quaisquer pessoas que estejam integradas naquele projeto. O calendário é possível indicar os afazeres próximos ou até no mesmo dia, com data e hora específica, basta apenas em clicar no dia e selecionar nome do evento, data, hora e pessoas envolvidas, podendo até mesmo utilizar de recursos de itens necessários para aquele "chamado", observações gerais, e o sistema se encarregará de alertá-lo. Em outra aba de custos pessoais/ metas é possível cadastrar o valor do salário e gastos e o sistema se encarregará de mostrar os gastos e organizar os gráficos e gerando relatórios. Por fim, mostrar economia e fechar chamado assim que resolvido. 
+    Primeiro, o usuário administrador deve cadastrar os usuários (funcionários e/ou outros admin.) e suas respectivas equipes. Ao realizar o "sign in" no aplicativo, um usuário é capaz de visualizar na tela principal os últimos chamados lançados, além da opção de criar um novo chamado. Ao tocar/clicar no ícone "detalhes" de um chamado, o usuário é guiado à uma tela com todas as informações pertinentes, descritas pelo criador do chamado, além das opções de "aderir" e "comentar". Ao aderir à um chamado, o usuário passará a receber notificações (personalizáveis) sobre este chamado, como proximidade do prazo limite, e estará efetivamente integrado àquele chamado.
+
+    Na parte de calendário do aplicativo, é possível visualizar de forma rápida e prática os prazos de chamados que você aderiu (que você decidiu se integrar), com informações úteis como data e hora. Além disto, ao tocar/clicar em um dia específico, o usuário poderá visualizar, de forma prática, todos os chamados que ele aderiu e que possuem como prazo limite aquele dia.
 
 # Entidades
 
@@ -17,9 +19,15 @@ Primeiro o usuário administrador, cadastra usuários, equipes, funcionários, o
 # Casos de Uso
 
 * Efetuar Login
-* Manutenção de Chamado
-* Manutenção de Calendário
+* Manter Cadastro (Create, Read, Update, Delete)
+* Manter Chamado (Create, Read, Update, Delete)
+* Integrar Chamado
+* Comentar Chamado
+* Visualizar Calendário
 * Visualizar Notificação
+* Personalizar Notificação
+* Visualizar Perfil de Usuário
+* Visualizar Lista de Usuários
 
 # Diagrama de Casos de Uso
 
