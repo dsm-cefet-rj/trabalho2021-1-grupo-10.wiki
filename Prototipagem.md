@@ -43,10 +43,6 @@ usuário poderá visualizar, de forma prática, todos os chamados que ele aderiu
 * Visualizar Perfil de Usuário
 * Visualizar Lista de Usuários
 
-# Diagrama de Casos de Uso
-
-![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/a7e455518e024c18dcf55e775ffab32936cdf370/prototipo/usecase.png)
-
 # Telas do Protótipo
 
 ![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-10/blob/7cee5a621cac61170acfaaea4e9aabe97ad22bba/prototipo/Login%20(1).jpg)
