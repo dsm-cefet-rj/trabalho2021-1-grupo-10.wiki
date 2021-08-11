@@ -1,4 +1,4 @@
-# Descrição e nome do sistema
+# Descrição e Nome do Sistema
 O _Taskener_ é um aplicativo com o objetivo de melhorar a coordenação de funcionários de uma empresa, permitindo que estes 
 criem chamados para resolver problemas.
 
