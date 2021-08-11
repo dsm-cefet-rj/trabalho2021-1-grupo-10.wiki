@@ -1,5 +1,6 @@
 # Descrição do sistema e nome do sistema
-    _Taskener_ é um aplicativo com o objetivo de melhorar a coordenação de funcionários de uma empresa, permitindo que estes criem chamados para resolver problemas.
+    _Taskener_ é um aplicativo com o objetivo de melhorar a coordenação de funcionários de uma empresa, permitindo que estes criem chamados para resolver
+problemas.
 
 # Business Case Simplificado
     Dentro do ambiente empresarial, é necessário que os funcionários tenham uma boa coordenação entre si para que os objetivos e metas da empresa sejam
