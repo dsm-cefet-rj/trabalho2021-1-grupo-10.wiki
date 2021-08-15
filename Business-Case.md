@@ -1,7 +1,7 @@
 # Proposito:
 Montar um sistema de chamados, focado em empresas. O cliente pode montar um planner que faça chamados.
 
-#Ideia do Plano de Negocios:
+# Ideia do Plano de Negocios:
 Focado em montar um esquema focado em pagamento único para empresas. O valor único seria de R$150,00.
 Caso uma empresa decida optar por um plano premium, ela terá suporte e recursos como a garantia técnica em horário comercial e as atualizações são priorizadas. 
 Para tal, foi considerado que 20% das empresas, mesmo após pagamento, peçam o dinheiro de volta, o que existe na política da empresa. Isso gera uma confiabilidade alta e auxilia na formação de fidelidade com empresas.
