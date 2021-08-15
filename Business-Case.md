@@ -22,8 +22,6 @@ A Tabela está abaixo.
 # Periodo de Retorno
 Com base na tabela acima, o período de retorno será de 15 meses para que dê lucro, e 17 meses para que se recupere o investimento inicial de R$5.700,00
 
-Planilha completa:encurtador.com.br/yB249
-
 # Beneficios
 1. Melhorias na hora de fazer um chamado.
 2. Menor risco de vazar dados pessoais e empresariais.
