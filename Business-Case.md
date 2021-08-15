@@ -21,6 +21,7 @@ A Tabela está abaixo.
 
 # Periodo de Retorno
 Com base na tabela acima, o período de retorno será de 15 meses para que dê lucro, e 17 meses para que se recupere o investimento inicial de R$5.700,00
+
 Tabela completa: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/12377601782_cefet-rj_br/Ee9Wzac-StVKos4Mjz-WF4MBTAYD4NhBUvDUX3poXvIUqw?e=NbeVTz
 
 # Beneficios
