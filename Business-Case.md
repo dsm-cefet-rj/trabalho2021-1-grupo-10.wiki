@@ -15,12 +15,13 @@ Também foi considerado que na receita passada há o custo dos servidores.
 A Tabela está abaixo.
 
 
-![Tabela de Valor Presente Liquido](https://i.ibb.co/gyVd4CZ/VLP3.jpg)
+![Tabela de Valor Presente Liquido](https://i.ibb.co/wR9FRpb/Valor-presente-liquido.png)
 
 
 
 # Periodo de Retorno
-Com base na tabela acima, o período de retorno será de 12 meses para que dê lucro.
+Com base na tabela acima, o período de retorno será de 15 meses para que dê lucro, e 17 meses para que se recupere o investimento inicial de R$5.700,00
+Tabela completa: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/12377601782_cefet-rj_br/Ee9Wzac-StVKos4Mjz-WF4MBTAYD4NhBUvDUX3poXvIUqw?e=NbeVTz
 
 # Beneficios
 1. Melhorias na hora de fazer um chamado.
