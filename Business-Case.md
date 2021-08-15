@@ -15,14 +15,14 @@ Também foi considerado que na receita passada há o custo dos servidores.
 A Tabela está abaixo.
 
 
-![Tabela de Valor Presente Liquido](https://i.ibb.co/wR9FRpb/Valor-presente-liquido.png)
+![Tabela de Valor Presente Liquido]https://i.ibb.co/hX8McgY/Valor-presente-liquido.png)
 
 
 
 # Periodo de Retorno
 Com base na tabela acima, o período de retorno será de 15 meses para que dê lucro, e 17 meses para que se recupere o investimento inicial de R$5.700,00
 
-Tabela completa: 
+Planilha completa: encurtador.com.br/yB249
 
 # Beneficios
 1. Melhorias na hora de fazer um chamado.
