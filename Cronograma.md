@@ -1,6 +1,6 @@
 # Ideia do Cronograma
 
-A ideia é conseguirmos fazer tudo em até 3 meses.
+A ideia é conseguirmos fazer tudo em 3 meses no máximo em 4. O Cronograma servirá como base para que se tenha o entendimento do projeto e faça-o de forma eficiente.
 
 # Imagem do Cronograma
 
