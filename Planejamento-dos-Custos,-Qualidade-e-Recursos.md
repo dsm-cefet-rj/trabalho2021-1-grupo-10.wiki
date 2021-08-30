@@ -1,6 +1,6 @@
 **Planejamento de Custo:**
 ***
-![](https://i.ibb.co/g6BFp4y/Plano-de-Custo.png)
+![](https://i.ibb.co/F0WD8TJ/Plano-de-Custo.png)
 
 **Controle de Qualidade**
 ***
