@@ -14,7 +14,7 @@ Para tal, foi considerado que o programa será feito para pessoas de uso mobile 
 Também foi considerado que na receita passada há o custo dos servidores.
 Uma Tabela simplificada abaixo, junto com links para tabelas mais detalhadas
 
-![](https://ibb.co/K7G8Tq0/Tabela-Simples.jpg)
+![](https://ibb.co/K7G8Tq0.jpg)
 
 
 Tabela de valor Líquido: https://ibb.co/ZmTQPyJ
