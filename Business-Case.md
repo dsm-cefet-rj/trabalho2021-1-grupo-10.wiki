@@ -15,7 +15,7 @@ Também foi considerado que na receita passada há o custo dos servidores.
 A Tabela está abaixo.
 
 
-!(https://ibb.co/7WK32p7)
+!(https://ibb.co/ZmTQPyJ)
 
 
 
