@@ -15,7 +15,9 @@ Também foi considerado que na receita passada há o custo dos servidores.
 A Tabela está abaixo.
 
 
-![Tabela de Valor Presente Liquido](https://i.ibb.co/hX8McgY/Valor-presente-liquido.png)
+![Tabela de Valor Presente Liquido](https://ibb.co/ZmTQPyJ.png)
+
+
 
 
 
