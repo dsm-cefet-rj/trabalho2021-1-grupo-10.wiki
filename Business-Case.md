@@ -16,6 +16,8 @@ A Tabela está abaixo.
 
 
 Tabela de valor Líquido: https://ibb.co/ZmTQPyJ
+
+
 Tabela de Churn: https://ibb.co/7WK32p7
 
 
