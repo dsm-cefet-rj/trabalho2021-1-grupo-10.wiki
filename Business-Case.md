@@ -12,7 +12,9 @@ Nossa ideia é: não importa a quantidade de empregados da empresa, o importante
 # Valor Presente Liquido:
 Para tal, foi considerado que o programa será feito para pessoas de uso mobile e usará AD para aumentar as receitas.
 Também foi considerado que na receita passada há o custo dos servidores.
-A Tabela está abaixo.
+Uma Tabela simplificada abaixo, junto com links para tabelas mais detalhadas
+
+![](https://ibb.co/K7G8Tq0.jpg)
 
 
 Tabela de valor Líquido: https://ibb.co/ZmTQPyJ
