@@ -20,7 +20,7 @@ Tabela de valor Líquido: https://ibb.co/7WK32p7
 
 
 # Periodo de Retorno
-Com base na tabela acima, o período de retorno será de 15 meses para que dê lucro, e 20 meses para que se recupere o investimento inicial de R$5.700,00
+Com base na tabela acima, o período de retorno será de 12 meses para que dê lucro, e 20 meses para que se recupere o investimento inicial de R$5.700,00
 
 # Beneficios
 1. Melhorias na hora de fazer um chamado.
