@@ -4,7 +4,7 @@ A ideia é conseguirmos fazer tudo em 3 meses no máximo em 4. O Cronograma serv
 
 # Imagem do Cronograma
 
-![](https://i.ibb.co/Zcdm5GZ/CRONOGRAMANAOWEB.jpg)
+![](https://i.ibb.co/cvXXNmY/cronograma.png)
 
 # Imagem do EAP abaixo
 
