@@ -15,8 +15,8 @@ Também foi considerado que na receita passada há o custo dos servidores.
 A Tabela está abaixo.
 
 
-!(https://ibb.co/ZmTQPyJ)
-
+Tabela de valor Líquido: https://ibb.co/ZmTQPyJ
+Tabela de Churn: https://ibb.co/7WK32p7
 
 
 
