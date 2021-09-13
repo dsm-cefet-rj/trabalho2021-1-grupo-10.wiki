@@ -1,8 +1,8 @@
 # Planejamento de Custo:
 
-(https://i.ibb.co/D8NZyh7/Plano-2) 
+![](https://i.ibb.co/D8NZyh7/Plano-2) 
 
-(https://i.ibb.co/J33MDDd/Plano-de-Custo)
+![](https://i.ibb.co/J33MDDd/Plano-de-Custo)
 
 # Controle de Qualidade
 
