@@ -16,13 +16,7 @@ Segue uma Tabela simplificada abaixo, junto com links para a tabela mais detalha
 
 ![](https://i.ibb.co/tCJ82qY/Tabela.png)
 
-
-Tabela de valor Líquido: https://ibb.co/ZmTQPyJ
-
-
-Tabela de Churn: https://ibb.co/7WK32p7
-
-
+Tabela de valor Líquido: https://ibb.co/7WK32p7
 
 
 # Periodo de Retorno
